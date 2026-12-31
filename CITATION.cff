@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the original CricketDream Research study and acknowledge Cricsheet as the data source."
+title: "Virat Kohli IPL batting evolution: contextual scoring and phase exposure (2008–2026)"
+authors:
+  - name: "CricketDream Research"
+date-released: 2026-12-31
+url: "https://www.cricketdream.in/research/virat-kohli-ipl-career"
+version: "1.0"
+type: dataset
